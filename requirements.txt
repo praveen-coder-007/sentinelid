@@ -1,0 +1,7 @@
+# core
+PyYAML>=6.0
+
+# optional — live collection, AI triage, Slack, dashboard
+requests>=2.31        # live Okta collector + Slack webhook
+anthropic>=0.40       # AI triage enrichment (set ANTHROPIC_API_KEY)
+streamlit>=1.40       # web dashboard (python -m streamlit run src/dashboard.py)

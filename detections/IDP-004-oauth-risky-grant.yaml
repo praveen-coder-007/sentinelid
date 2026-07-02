@@ -1,0 +1,20 @@
+id: IDP-004
+name: OAuth Grant to Unverified App
+severity: high
+status: production
+provider: any
+description: >
+  A user granted OAuth/OIDC access to an application flagged as unverified or
+  high-risk — a common consent-phishing persistence technique.
+mitre:
+  tactic: TA0003 Persistence
+  technique: T1098
+  technique_name: Account Manipulation
+references:
+  - https://attack.mitre.org/techniques/T1098/
+detection:
+  type: match
+  where:
+    activity: oauth_grant
+    outcome: success
+    app: [Unverified Mail Client, Telemetry Sync, QuickInvoice Connector]

@@ -1,0 +1,18 @@
+id: IDP-001
+name: Impossible Travel
+severity: high
+status: production
+provider: any
+description: >
+  Two successful logins from locations physically impossible to travel between in
+  the elapsed time, implying stolen credentials or a hijacked session.
+mitre:
+  tactic: TA0001 Initial Access
+  technique: T1078
+  technique_name: Valid Accounts
+references:
+  - https://attack.mitre.org/techniques/T1078/
+detection:
+  type: impossible_travel
+  group_by: user
+  max_kmh: 900

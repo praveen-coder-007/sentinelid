@@ -1,0 +1,19 @@
+id: IDP-008
+name: Dormant Account Reactivated
+severity: medium
+status: experimental
+provider: any
+description: >
+  A previously deactivated account was re-enabled. Attackers revive dormant
+  accounts to regain access while avoiding new-account scrutiny.
+mitre:
+  tactic: TA0003 Persistence
+  technique: T1098
+  technique_name: Account Manipulation
+references:
+  - https://attack.mitre.org/techniques/T1098/
+detection:
+  type: match
+  where:
+    activity: account_change
+    outcome: success

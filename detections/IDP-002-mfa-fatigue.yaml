@@ -1,0 +1,24 @@
+id: IDP-002
+name: MFA Fatigue / Push Bombing
+severity: high
+status: production
+provider: any
+description: >
+  An attacker with valid credentials spams MFA push prompts until the user
+  approves one out of annoyance. Detected as repeated denied pushes followed by
+  an accepted one in a short window.
+mitre:
+  tactic: TA0001 Initial Access
+  technique: T1621
+  technique_name: Multi-Factor Authentication Request Generation
+references:
+  - https://attack.mitre.org/techniques/T1621/
+detection:
+  type: sequence
+  group_by: user
+  window_minutes: 10
+  steps:
+    - where: {activity: mfa_challenge, outcome: denied}
+      min_count: 3
+    - where: {activity: mfa_challenge, outcome: success}
+      min_count: 1

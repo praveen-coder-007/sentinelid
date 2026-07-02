@@ -1,0 +1,20 @@
+id: IDP-006
+name: Login from Anonymizing Service
+severity: medium
+status: production
+provider: any
+description: >
+  A successful login originating from Tor, a known VPN, or an anonymizing proxy.
+  Benign for some users; high-signal when paired with other anomalies.
+mitre:
+  tactic: TA0001 Initial Access
+  technique: T1078
+  technique_name: Valid Accounts
+references:
+  - https://attack.mitre.org/techniques/T1078/
+detection:
+  type: match
+  where:
+    activity: login
+    outcome: success
+    is_anonymizer: true

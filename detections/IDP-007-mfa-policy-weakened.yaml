@@ -1,0 +1,19 @@
+id: IDP-007
+name: MFA / Security Policy Weakened
+severity: critical
+status: production
+provider: any
+description: >
+  An MFA or authentication policy was modified in a way that reduces protection
+  (factor removed, policy disabled). Often a precursor to account takeover.
+mitre:
+  tactic: TA0005 Defense Evasion
+  technique: T1556
+  technique_name: Modify Authentication Process
+references:
+  - https://attack.mitre.org/techniques/T1556/
+detection:
+  type: match
+  where:
+    activity: policy_change
+    outcome: success

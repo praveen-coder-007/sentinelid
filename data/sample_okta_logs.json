@@ -1,0 +1,1085 @@
+[
+  {
+    "uuid": "id-0000",
+    "published": "2026-06-20T09:00:00Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "SUCCESS"
+    },
+    "actor": {
+      "alternateId": "jordan@acme.io",
+      "displayName": "Jordan Lee",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.83",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 10886,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0001",
+    "published": "2026-06-20T09:02:00Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "SUCCESS"
+    },
+    "actor": {
+      "alternateId": "jordan@acme.io",
+      "displayName": "Jordan Lee",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.102",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 43659,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0002",
+    "published": "2026-06-20T09:04:00Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "SUCCESS"
+    },
+    "actor": {
+      "alternateId": "jordan@acme.io",
+      "displayName": "Jordan Lee",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.13",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 5747,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0003",
+    "published": "2026-06-20T09:06:00Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "SUCCESS"
+    },
+    "actor": {
+      "alternateId": "jordan@acme.io",
+      "displayName": "Jordan Lee",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.211",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 36119,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0004",
+    "published": "2026-06-20T09:08:00Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "SUCCESS"
+    },
+    "actor": {
+      "alternateId": "jordan@acme.io",
+      "displayName": "Jordan Lee",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.25",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 24965,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0005",
+    "published": "2026-06-20T09:10:00Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "SUCCESS"
+    },
+    "actor": {
+      "alternateId": "jordan@acme.io",
+      "displayName": "Jordan Lee",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.150",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 4801,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0006",
+    "published": "2026-06-20T09:12:00Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "SUCCESS"
+    },
+    "actor": {
+      "alternateId": "jordan@acme.io",
+      "displayName": "Jordan Lee",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.233",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 34255,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0007",
+    "published": "2026-06-20T09:14:00Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "SUCCESS"
+    },
+    "actor": {
+      "alternateId": "jordan@acme.io",
+      "displayName": "Jordan Lee",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.55",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 3457,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0008",
+    "published": "2026-06-20T09:16:00Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "SUCCESS"
+    },
+    "actor": {
+      "alternateId": "jordan@acme.io",
+      "displayName": "Jordan Lee",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.23",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 29419,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0009",
+    "published": "2026-06-20T09:18:00Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "SUCCESS"
+    },
+    "actor": {
+      "alternateId": "jordan@acme.io",
+      "displayName": "Jordan Lee",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.108",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 5578,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0010",
+    "published": "2026-06-20T09:20:00Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "SUCCESS"
+    },
+    "actor": {
+      "alternateId": "jordan@acme.io",
+      "displayName": "Jordan Lee",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.62",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 6944,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0011",
+    "published": "2026-06-20T09:22:00Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "SUCCESS"
+    },
+    "actor": {
+      "alternateId": "jordan@acme.io",
+      "displayName": "Jordan Lee",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.142",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 28821,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0012",
+    "published": "2026-06-20T09:24:00Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "SUCCESS"
+    },
+    "actor": {
+      "alternateId": "jordan@acme.io",
+      "displayName": "Jordan Lee",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.16",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 55188,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0013",
+    "published": "2026-06-20T09:26:00Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "SUCCESS"
+    },
+    "actor": {
+      "alternateId": "jordan@acme.io",
+      "displayName": "Jordan Lee",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.145",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 9113,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0014",
+    "published": "2026-06-20T09:28:00Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "SUCCESS"
+    },
+    "actor": {
+      "alternateId": "jordan@acme.io",
+      "displayName": "Jordan Lee",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.243",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 15630,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0015",
+    "published": "2026-06-20T09:40:00Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "SUCCESS"
+    },
+    "actor": {
+      "alternateId": "alice@acme.io",
+      "displayName": "Alice Ng",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.162",
+      "geographicalContext": {
+        "country": "US",
+        "city": "New York",
+        "geolocation": {
+          "lat": 40.71,
+          "lon": -74.01
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 42119,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0017",
+    "published": "2026-06-20T09:50:00Z",
+    "eventType": "user.authentication.auth_via_mfa",
+    "outcome": {
+      "result": "DENY"
+    },
+    "actor": {
+      "alternateId": "bob@acme.io",
+      "displayName": "Bob Ray",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.148",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 39374,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0018",
+    "published": "2026-06-20T09:51:00Z",
+    "eventType": "user.authentication.auth_via_mfa",
+    "outcome": {
+      "result": "DENY"
+    },
+    "actor": {
+      "alternateId": "bob@acme.io",
+      "displayName": "Bob Ray",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.102",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 4249,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0019",
+    "published": "2026-06-20T09:52:00Z",
+    "eventType": "user.authentication.auth_via_mfa",
+    "outcome": {
+      "result": "DENY"
+    },
+    "actor": {
+      "alternateId": "bob@acme.io",
+      "displayName": "Bob Ray",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.250",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 15488,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0020",
+    "published": "2026-06-20T09:53:00Z",
+    "eventType": "user.authentication.auth_via_mfa",
+    "outcome": {
+      "result": "DENY"
+    },
+    "actor": {
+      "alternateId": "bob@acme.io",
+      "displayName": "Bob Ray",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.12",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 37481,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0021",
+    "published": "2026-06-20T09:55:00Z",
+    "eventType": "user.authentication.auth_via_mfa",
+    "outcome": {
+      "result": "SUCCESS"
+    },
+    "actor": {
+      "alternateId": "bob@acme.io",
+      "displayName": "Bob Ray",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.220",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 9727,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0022",
+    "published": "2026-06-20T10:00:00Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "FAILURE"
+    },
+    "actor": {
+      "alternateId": "carol@acme.io",
+      "displayName": "Carol Sims",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.75",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 28468,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0023",
+    "published": "2026-06-20T10:00:18Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "FAILURE"
+    },
+    "actor": {
+      "alternateId": "carol@acme.io",
+      "displayName": "Carol Sims",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.37",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 36434,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0024",
+    "published": "2026-06-20T10:00:36Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "FAILURE"
+    },
+    "actor": {
+      "alternateId": "carol@acme.io",
+      "displayName": "Carol Sims",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.31",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 38415,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0025",
+    "published": "2026-06-20T10:00:54Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "FAILURE"
+    },
+    "actor": {
+      "alternateId": "carol@acme.io",
+      "displayName": "Carol Sims",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.79",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 37717,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0026",
+    "published": "2026-06-20T10:01:12Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "FAILURE"
+    },
+    "actor": {
+      "alternateId": "carol@acme.io",
+      "displayName": "Carol Sims",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.209",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 45695,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0027",
+    "published": "2026-06-20T10:01:30Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "FAILURE"
+    },
+    "actor": {
+      "alternateId": "carol@acme.io",
+      "displayName": "Carol Sims",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.47",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 7753,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0028",
+    "published": "2026-06-20T10:01:48Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "FAILURE"
+    },
+    "actor": {
+      "alternateId": "carol@acme.io",
+      "displayName": "Carol Sims",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.149",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 38434,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0029",
+    "published": "2026-06-20T10:02:06Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "FAILURE"
+    },
+    "actor": {
+      "alternateId": "carol@acme.io",
+      "displayName": "Carol Sims",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.164",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 13312,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0030",
+    "published": "2026-06-20T10:02:24Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "FAILURE"
+    },
+    "actor": {
+      "alternateId": "carol@acme.io",
+      "displayName": "Carol Sims",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.96",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 7385,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0031",
+    "published": "2026-06-20T10:02:42Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "FAILURE"
+    },
+    "actor": {
+      "alternateId": "carol@acme.io",
+      "displayName": "Carol Sims",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.141",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 47668,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0016",
+    "published": "2026-06-20T10:10:00Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "SUCCESS"
+    },
+    "actor": {
+      "alternateId": "alice@acme.io",
+      "displayName": "Alice Ng",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.150",
+      "geographicalContext": {
+        "country": "SG",
+        "city": "Singapore",
+        "geolocation": {
+          "lat": 1.35,
+          "lon": 103.82
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 5054,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0032",
+    "published": "2026-06-20T10:20:00Z",
+    "eventType": "app.oauth2.as.consent.grant",
+    "outcome": {
+      "result": "SUCCESS"
+    },
+    "actor": {
+      "alternateId": "dave@acme.io",
+      "displayName": "Dave Cole",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.17",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 37986,
+      "isProxy": false
+    },
+    "target": [
+      {
+        "type": "AppInstance",
+        "displayName": "Unverified Mail Client"
+      }
+    ]
+  },
+  {
+    "uuid": "id-0033",
+    "published": "2026-06-20T10:25:00Z",
+    "eventType": "user.account.privilege.grant",
+    "outcome": {
+      "result": "SUCCESS"
+    },
+    "actor": {
+      "alternateId": "eve@acme.io",
+      "displayName": "Eve Park",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.16",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 41567,
+      "isProxy": false
+    },
+    "target": [
+      {
+        "type": "Role",
+        "displayName": "Super Administrator"
+      }
+    ]
+  },
+  {
+    "uuid": "id-0034",
+    "published": "2026-06-20T10:30:00Z",
+    "eventType": "user.session.start",
+    "outcome": {
+      "result": "SUCCESS"
+    },
+    "actor": {
+      "alternateId": "frank@acme.io",
+      "displayName": "Frank Ito",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.53",
+      "geographicalContext": {
+        "country": "DE",
+        "city": "Frankfurt",
+        "geolocation": {
+          "lat": 50.11,
+          "lon": 8.68
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 33533,
+      "isProxy": true
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0035",
+    "published": "2026-06-20T10:35:00Z",
+    "eventType": "policy.lifecycle.update",
+    "outcome": {
+      "result": "SUCCESS"
+    },
+    "actor": {
+      "alternateId": "admin@acme.io",
+      "displayName": "Site Admin",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.175",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 35846,
+      "isProxy": false
+    },
+    "target": []
+  },
+  {
+    "uuid": "id-0036",
+    "published": "2026-06-20T10:40:00Z",
+    "eventType": "user.lifecycle.reactivate",
+    "outcome": {
+      "result": "SUCCESS"
+    },
+    "actor": {
+      "alternateId": "ghost@acme.io",
+      "displayName": "Old Account",
+      "type": "User"
+    },
+    "client": {
+      "ipAddress": "198.51.100.110",
+      "geographicalContext": {
+        "country": "US",
+        "city": "Austin",
+        "geolocation": {
+          "lat": 30.27,
+          "lon": -97.74
+        }
+      }
+    },
+    "securityContext": {
+      "asNumber": 51936,
+      "isProxy": false
+    },
+    "target": []
+  }
+]

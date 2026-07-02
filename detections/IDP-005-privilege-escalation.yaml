@@ -1,0 +1,20 @@
+id: IDP-005
+name: Privileged Role Assignment
+severity: high
+status: production
+provider: any
+description: >
+  An account was granted a privileged/administrative role. Legitimate in change
+  windows, suspicious otherwise — every grant is surfaced for review.
+mitre:
+  tactic: TA0004 Privilege Escalation
+  technique: T1078.004
+  technique_name: "Valid Accounts: Cloud Accounts"
+references:
+  - https://attack.mitre.org/techniques/T1078/004/
+detection:
+  type: match
+  where:
+    activity: role_assignment
+    outcome: success
+    target: [Super Administrator, Global Administrator, Org Admin]

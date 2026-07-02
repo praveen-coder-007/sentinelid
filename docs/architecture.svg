@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" font-family="'Segoe UI',system-ui,sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#38bdf8"/>
+    </marker>
+    <style>
+      .stage { fill:#1e293b; stroke:#334155; stroke-width:1.5; rx:12; }
+      .engine { fill:#1e293b; stroke:#38bdf8; stroke-width:2; }
+      .title { fill:#f8fafc; font-size:30px; font-weight:700; }
+      .sub { fill:#94a3b8; font-size:15px; }
+      .label { fill:#e2e8f0; font-size:17px; font-weight:600; }
+      .step  { fill:#7dd3fc; font-size:12px; font-weight:700; letter-spacing:1px; }
+      .item  { fill:#94a3b8; font-size:12.5px; }
+      .flow  { stroke:#38bdf8; stroke-width:2; fill:none; }
+      .chip  { fill:#0b1220; stroke:#334155; stroke-width:1; rx:5; }
+      .chiptext { fill:#cbd5e1; font-size:11.5px; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="600" fill="url(#bg)"/>
+
+  <text x="60" y="62" class="title">SentinelID</text>
+  <text x="60" y="90" class="sub">Identity-centric threat detection &#8212; collect &#8594; normalize &#8594; detect &#8594; enrich &#8594; alert</text>
+
+  <!-- pipeline stages -->
+  <!-- 1 Sources -->
+  <rect class="stage" x="60" y="140" width="170" height="150" rx="12"/>
+  <text x="78" y="168" class="step">01 SOURCES</text>
+  <text x="78" y="194" class="label">Identity Providers</text>
+  <text x="78" y="220" class="item">Okta System Log</text>
+  <text x="78" y="240" class="item">Entra ID sign-ins</text>
+  <text x="78" y="260" class="item">Google Workspace</text>
+  <text x="78" y="280" class="item">GitHub audit log</text>
+
+  <!-- 2 Collectors -->
+  <rect class="stage" x="270" y="140" width="160" height="150" rx="12"/>
+  <text x="288" y="168" class="step">02 COLLECT</text>
+  <text x="288" y="194" class="label">Collectors</text>
+  <text x="288" y="220" class="item">Python clients</text>
+  <text x="288" y="240" class="item">REST API + paging</text>
+  <text x="288" y="260" class="item">or JSON file load</text>
+
+  <!-- 3 Normalize -->
+  <rect class="stage" x="470" y="140" width="160" height="150" rx="12"/>
+  <text x="488" y="168" class="step">03 NORMALIZE</text>
+  <text x="488" y="194" class="label">Common Schema</text>
+  <text x="488" y="220" class="item">OCSF-inspired</text>
+  <text x="488" y="240" class="item">actor / source /</text>
+  <text x="488" y="260" class="item">activity / outcome</text>
+
+  <!-- 4 Detection engine (highlighted) -->
+  <rect class="engine" x="670" y="140" width="180" height="150" rx="12"/>
+  <text x="688" y="168" class="step">04 DETECT</text>
+  <text x="688" y="194" class="label">Detection Engine</text>
+  <text x="688" y="220" class="item">YAML rules-as-code</text>
+  <text x="688" y="240" class="item">match · threshold</text>
+  <text x="688" y="260" class="item">sequence · travel</text>
+  <text x="688" y="280" class="item">MITRE ATT&amp;CK tagged</text>
+
+  <!-- 5 Enrich -->
+  <rect class="stage" x="890" y="140" width="150" height="150" rx="12"/>
+  <text x="908" y="168" class="step">05 ENRICH</text>
+  <text x="908" y="194" class="label">AI Triage</text>
+  <text x="908" y="220" class="item">what happened</text>
+  <text x="908" y="240" class="item">why suspicious</text>
+  <text x="908" y="260" class="item">recommended action</text>
+
+  <!-- 6 Alert -->
+  <rect class="stage" x="1080" y="140" width="60" height="150" rx="12"/>
+  <text x="1095" y="168" class="step" transform="rotate(90 1095 168)">06 ALERT</text>
+  <text x="1110" y="250" class="label" transform="rotate(90 1110 250)">Sinks</text>
+
+  <!-- flow arrows -->
+  <line class="flow" x1="230" y1="215" x2="268" y2="215" marker-end="url(#arrow)"/>
+  <line class="flow" x1="430" y1="215" x2="468" y2="215" marker-end="url(#arrow)"/>
+  <line class="flow" x1="630" y1="215" x2="668" y2="215" marker-end="url(#arrow)"/>
+  <line class="flow" x1="850" y1="215" x2="888" y2="215" marker-end="url(#arrow)"/>
+  <line class="flow" x1="1040" y1="215" x2="1078" y2="215" marker-end="url(#arrow)"/>
+
+  <!-- sinks chips -->
+  <rect class="chip" x="900" y="320" width="90" height="26" rx="5"/>
+  <text x="912" y="337" class="chiptext">Console</text>
+  <rect class="chip" x="1000" y="320" width="70" height="26" rx="5"/>
+  <text x="1012" y="337" class="chiptext">Slack</text>
+  <rect class="chip" x="900" y="354" width="170" height="26" rx="5"/>
+  <text x="912" y="371" class="chiptext">Streamlit dashboard</text>
+  <line class="flow" x1="1110" y1="290" x2="1110" y2="333" stroke-dasharray="4 3"/>
+  <line class="flow" x1="1110" y1="333" x2="1072" y2="333" marker-end="url(#arrow)" stroke-dasharray="4 3"/>
+
+  <!-- detection library band -->
+  <rect x="60" y="420" width="1080" height="130" rx="12" fill="#111c30" stroke="#1f2d44" stroke-width="1.5"/>
+  <text x="84" y="452" class="step">DETECTION LIBRARY &#8212; 8 RULES, MITRE-MAPPED</text>
+
+  <g class="chiptext" font-size="12.5">
+    <rect class="chip" x="84"  y="468" width="180" height="26"/><text x="96"  y="485">IDP-001 Impossible Travel</text>
+    <rect class="chip" x="274" y="468" width="200" height="26"/><text x="286" y="485">IDP-002 MFA Fatigue / Push</text>
+    <rect class="chip" x="484" y="468" width="190" height="26"/><text x="496" y="485">IDP-003 Password Spray</text>
+    <rect class="chip" x="684" y="468" width="210" height="26"/><text x="696" y="485">IDP-004 OAuth Grant (risky app)</text>
+    <rect class="chip" x="904" y="468" width="210" height="26"/><text x="916" y="485">IDP-005 Privilege Escalation</text>
+
+    <rect class="chip" x="84"  y="504" width="200" height="26"/><text x="96"  y="521">IDP-006 Login from Anonymizer</text>
+    <rect class="chip" x="294" y="504" width="220" height="26"/><text x="306" y="521">IDP-007 MFA / Policy Weakened</text>
+    <rect class="chip" x="524" y="504" width="230" height="26"/><text x="536" y="521">IDP-008 Dormant Acct Reactivated</text>
+    <rect class="chip" x="764" y="504" width="350" height="26"/><text x="776" y="521">+ add coverage by writing YAML, not code</text>
+  </g>
+</svg>
